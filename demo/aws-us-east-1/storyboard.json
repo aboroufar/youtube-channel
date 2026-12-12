@@ -1,0 +1,318 @@
+{
+  "title": "The night us-east-1 forgot its own name",
+  "style": "Hand-drawn comic editorial illustration, bold black ink outlines, loose watercolor wash with crosshatch shading, warm paper texture. Muted palette with teal, alarm red and mustard-yellow accents. Expressive white stick-figure characters with oversized round eyes and big round hands. Playful slapstick humor, one clear visual gag, readable at a glance. Wide 16:9 composition with empty space in the upper third for captions. Absolutely no text, no letters, no numbers, no logos, no signage, no brand marks.",
+  "shots": [
+    {
+      "id": "s01",
+      "chapter": "Cold open",
+      "shot": "illustration",
+      "narration": "October nineteenth, 2025. Eleven forty-eight PM, Pacific time. Somewhere, an on-call engineer has finally fallen asleep... and their phone is about to ruin that.",
+      "image": "Night bedroom seen from the side. The on-call engineer is fast asleep in bed under a teal blanket, peacefully hugging a small plush toy shaped like a server rack. On the bedside table a smartphone vibrates so violently it hovers above the table, with cartoon shake lines. The grumpy cat sits on the end of the bed glaring at the phone. A window shows a night city skyline and a moon.",
+      "camera": [
+        1,
+        1.12,
+        "70% 60%"
+      ],
+      "callouts": [
+        {
+          "text": "11:48 PM, Pacific",
+          "at": "eleven",
+          "x": 4,
+          "y": 6
+        }
+      ],
+      "cast": [
+        "engineer",
+        "cat"
+      ],
+      "must": [
+        "engineer asleep in bed hugging a plush server-rack toy",
+        "smartphone hovering above the bedside table with shake lines",
+        "the orange tabby cat glaring at the phone",
+        "window with night skyline and a moon"
+      ]
+    },
+    {
+      "id": "s02",
+      "shot": "illustration",
+      "narration": "Bzzt. Then again. And again. Because all across the internet, things are quietly... falling over.",
+      "image": "The SAME bedroom as the reference scene, seconds later. The engineer SITS BOLT UPRIGHT in bed (torso vertical, not lying down), hair standing straight up, eyes huge, mouth open in a scream. The same smartphone on the bedside table glows red with red notification bars on its screen (abstract bars only). Exactly ONE cat, the orange tabby, has leapt in fright and clings with all four paws to the top of the curtain, fur on end. A red rotating alarm light on a shelf floods the room with red light.",
+      "camera": [
+        1.08,
+        1,
+        "50% 45%"
+      ],
+      "callouts": [],
+      "cast": [
+        "engineer",
+        "cat"
+      ],
+      "must": [
+        "engineer sitting fully upright (not lying down) with hair standing on end",
+        "the smartphone on the bedside table glowing red with notification bars",
+        "exactly one orange tabby cat clinging to the top of the curtain",
+        "a red rotating alarm light"
+      ],
+      "continuity": "s01"
+    },
+    {
+      "id": "s03",
+      "shot": "split_screen",
+      "narration": "Games won't load. Banking apps spin forever. Smart doorbells forget who lives there. And millions of people do the exact same thing: turn it off... and on again.",
+      "image": "Two-panel comic split down the middle with a jagged ink line. Left panel, calm pale teal: a relaxed stick-figure family on a couch, everything fine. Right panel, alarm pink: a gamer stick figure screaming at a frozen loading spinner, a person locked outside while their smart doorbell camera looks away, a grandma vigorously shaking her phone, someone pressing a power button with an exaggerated finger.",
+      "camera": [
+        1,
+        1.06,
+        "75% 50%"
+      ],
+      "callouts": [
+        {
+          "text": "06:48 UTC",
+          "at": "games",
+          "x": 62,
+          "y": 6,
+          "red": true
+        }
+      ],
+      "cast": [],
+      "must": [
+        "a jagged vertical split between two panels",
+        "left: calm family relaxing on a couch",
+        "right: gamer screaming at a frozen loading spinner on a monitor",
+        "right: person locked outside a front door while the doorbell camera looks away",
+        "right: grandma shaking her phone",
+        "right: a giant finger pressing a power button"
+      ]
+    },
+    {
+      "id": "s04",
+      "chapter": "The empty record",
+      "shot": "title_card",
+      "narration": "So what actually happened? Honestly? The internet forgot an address. One address. Let me show you.",
+      "image": "The host stands beside THE ADDRESS BOOK, which stands OPEN on its wooden stand, facing the viewer, taller than him: both open pages are completely blank cream paper. He scratches his head with one hand and holds a huge magnifying glass up to the blank page with the other, puzzled. Warm paper background with soft red and blue watercolor splashes. The left half of the image is mostly empty.",
+      "camera": [
+        1,
+        1.05,
+        "80% 50%"
+      ],
+      "callouts": [
+        {
+          "text": "The night us-east-1 forgot its own name",
+          "at": "address",
+          "x": 4,
+          "y": 30,
+          "big": true
+        }
+      ],
+      "cast": [
+        "host",
+        "book"
+      ],
+      "must": [
+        "the host scratching his head",
+        "the teal address book standing OPEN on its stand with both pages blank and visible (not closed)",
+        "a huge magnifying glass held over a blank page",
+        "mostly empty left half"
+      ]
+    },
+    {
+      "id": "s05",
+      "shot": "diagram",
+      "narration": "Every app that talks to DynamoDB, Amazon's giant database, first asks DNS, the internet's address book: hey, where does DynamoDB live? Normally, DNS answers in a blink.",
+      "image": "A cutaway comic diagram in three parts, left to right. LEFT: a queue of the app robots holding parcels. MIDDLE: a friendly white stick-figure clerk in a teal vest stands at a tall wooden desk with THE ADDRESS BOOK open on it, pointing to the right. RIGHT: a huge glowing warehouse full of shelves of data crates. Dotted footpaths lead from the robots to the desk and from the desk to the warehouse. Empty space above each part.",
+      "camera": [
+        1,
+        1.04,
+        "50% 50%"
+      ],
+      "callouts": [
+        {
+          "text": "Your apps",
+          "at": "every",
+          "x": 6,
+          "y": 8
+        },
+        {
+          "text": "DNS: the address book",
+          "at": "dns",
+          "x": 34,
+          "y": 8
+        },
+        {
+          "text": "DynamoDB",
+          "at": "dynamodb",
+          "x": 72,
+          "y": 8
+        }
+      ],
+      "cast": [
+        "apps",
+        "book"
+      ],
+      "must": [
+        "a queue of tiny teal app robots with parcels on the left",
+        "a clerk at a desk with the teal address book open in the middle",
+        "a big warehouse of data crates on the right",
+        "dotted paths connecting the three"
+      ]
+    },
+    {
+      "id": "s06",
+      "shot": "illustration",
+      "narration": "Keeping that address up to date is a job for robots. Two of them, taking turns writing fresh plans into the book.",
+      "image": "THE ADDRESS BOOK lies open on the floor. Worker A (yellow hard hat) stands on a small stepladder writing neat wavy lines on its page with the giant yellow pencil, sparkling and efficient. Far behind on the right, Worker B (also a YELLOW hard hat, sleepy eyes) rides the green snail, sipping from a coffee mug in one hand and clutching the crumpled red paper plan in the other, blissfully unaware he is late. A wall clock without numbers hangs above.",
+      "camera": [
+        1,
+        1.08,
+        "30% 60%"
+      ],
+      "callouts": [],
+      "cast": [
+        "workers",
+        "book"
+      ],
+      "must": [
+        "Worker A robot in a yellow hard hat on a stepladder writing in the teal address book with a giant pencil",
+        "Worker B robot in a YELLOW hard hat riding a green snail",
+        "Worker B holding a coffee mug",
+        "Worker B holding a crumpled red paper plan",
+        "a wall clock without numbers"
+      ]
+    },
+    {
+      "id": "s07",
+      "shot": "illustration",
+      "narration": "But one robot was running late. By the time it showed up, its plan was ancient history, and it wrote it in anyway. Then the clean-up robot rolled by, spotted an old plan, and did what clean-up robots do.",
+      "image": "THE ADDRESS BOOK lies open. The clean-up robot proudly sweeps a whole page, with the crumpled red plan stuck on it, out of the book with its big broom and straight into a metal trash can. Worker B, still sitting on the green snail, gasps with mitten hands on its cheeks. Paper scraps fly through the air.",
+      "camera": [
+        1.1,
+        1,
+        "45% 55%"
+      ],
+      "callouts": [
+        {
+          "text": "Old plan",
+          "at": "ancient",
+          "x": 8,
+          "y": 10
+        }
+      ],
+      "cast": [
+        "workers",
+        "book"
+      ],
+      "must": [
+        "the clean-up robot with orange hard hat and vest sweeping a page into a trash can",
+        "the crumpled red plan on the swept page",
+        "Worker B robot on the green snail gasping",
+        "the teal address book with brass corners"
+      ]
+    },
+    {
+      "id": "s08",
+      "shot": "illustration",
+      "narration": "It deleted it. The whole entry. The address book now said... nothing.",
+      "image": "THE ADDRESS BOOK lies open with both pages completely blank. A single tumbleweed rolls across the empty page. A queue of the app robots stares at it, confused; one holds a blank map upside down (only a dotted route line on it); a puff of smoke shaped like a question mark rises above another. Stark, slightly eerie light.",
+      "camera": [
+        1,
+        1.14,
+        "50% 45%"
+      ],
+      "callouts": [
+        {
+          "text": "DNS record: empty",
+          "at": "nothing",
+          "x": 26,
+          "y": 8,
+          "red": true,
+          "stamp": true
+        }
+      ],
+      "cast": [
+        "apps",
+        "book"
+      ],
+      "must": [
+        "the teal address book open with blank pages",
+        "a tumbleweed on the page",
+        "the tiny teal app robots looking confused",
+        "one app robot holding a map upside down",
+        "a smoke question mark"
+      ]
+    },
+    {
+      "id": "s09",
+      "chapter": "Dominoes",
+      "shot": "illustration",
+      "narration": "DynamoDB itself was fine. It just couldn't be found. Engineers fixed that record in under three hours. But by then, everything built on top of it had started tipping over. Like dominoes.",
+      "image": "Inside a data center, a long row of giant server racks topples like dominoes, one after another. The host sprints alongside them pointing ahead, while the on-call engineer (still in pyjamas) desperately holds up one falling rack with a pizza box. Motion lines, flying cables, dramatic diagonal composition.",
+      "camera": [
+        1,
+        1.1,
+        "65% 55%"
+      ],
+      "callouts": [
+        {
+          "text": "Knock-on effects",
+          "at": "dominoes",
+          "x": 4,
+          "y": 6
+        }
+      ],
+      "cast": [
+        "host",
+        "engineer"
+      ],
+      "must": [
+        "server racks falling like dominoes",
+        "the host running and pointing",
+        "the engineer in striped pyjamas holding up a rack with a pizza box"
+      ]
+    },
+    {
+      "id": "s10",
+      "chapter": "The lesson",
+      "shot": "illustration",
+      "narration": "Full recovery took about fifteen hours. Fifteen! Because of one empty line. So, the lesson? If your automation can delete things... it needs a referee.",
+      "image": "The host, wearing a black-and-white striped referee shirt over his teal jacket, blows a whistle and holds up a red card. In front of him Worker A and the clean-up robot tug THE ADDRESS BOOK back and forth between them. A small crowd of the app robots cheers from the side. Bright, funny, triumphant ending shot.",
+      "camera": [
+        1.06,
+        1,
+        "45% 50%"
+      ],
+      "callouts": [
+        {
+          "text": "About 15 hours to full recovery",
+          "at": "fifteen",
+          "x": 4,
+          "y": 6
+        },
+        {
+          "text": "Lesson: automation needs a referee",
+          "at": "referee",
+          "x": 4,
+          "y": 20,
+          "red": true
+        }
+      ],
+      "cast": [
+        "host",
+        "workers",
+        "book"
+      ],
+      "must": [
+        "the host in a referee shirt with a whistle holding up a red card",
+        "Worker A robot and the clean-up robot tugging the teal address book",
+        "app robots cheering"
+      ]
+    }
+  ],
+  "cast": {
+    "host": "Character reference sheet of the channel host: a friendly thirty-something tech explainer with curly auburn hair, round black glasses, light stubble, teal bomber jacket over a white t-shirt, a yellow ID badge on a lanyard, a black headset resting around the neck, dark grey trousers, white sneakers. Show the same character four times on a plain off-white background: front view, three-quarter view, pointing, and laughing. Same ink-and-watercolor comic style.",
+    "engineer": "Reference sheet of the on-call engineer: a white stick-figure character with an oversized round head, huge round eyes, big round hands, a messy tuft of dark-brown hair, wearing blue-and-white striped pyjamas. Show front view, sleeping pose, and shocked pose with hair standing on end, on a plain off-white background.",
+    "cat": "Reference sheet of the engineer's cat: a chubby, grumpy orange tabby cat with dark stripes and an unimpressed face. Show sitting, glaring, and clinging upside down, on a plain off-white background.",
+    "book": "Reference sheet of THE ADDRESS BOOK prop: a gigantic old teal leather-bound book with brass corner caps and a brass clasp, thick cream pages filled only with neat wavy ink lines (no letters). Show it closed, open on a wooden stand, and open with completely blank pages, on a plain off-white background.",
+    "workers": "Reference sheet of three small worker robots, all with the same round white body, short antenna, big round eyes and white mitten hands: WORKER A wears a yellow hard hat and carries a giant yellow pencil; WORKER B wears a yellow hard hat, looks sleepy, holds a coffee mug and a crumpled red paper plan, and rides a green snail; the CLEAN-UP ROBOT wears an orange hard hat and orange safety vest and holds a big straw broom. Side by side on a plain off-white background.",
+    "apps": "Reference sheet of the APP ROBOTS: tiny teal round delivery robots on two wheels with big round eyes, each carrying a small cardboard parcel. Show a line of five of them with different expressions, on a plain off-white background."
+  }
+}

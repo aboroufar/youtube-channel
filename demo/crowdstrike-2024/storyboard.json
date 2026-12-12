@@ -1,0 +1,90 @@
+{
+  "title": "The update that bluescreened the world",
+  "style": "Hand-drawn comic editorial illustration, bold black ink outlines, loose watercolor wash with crosshatch shading, warm paper texture. Muted palette with teal, alarm red and mustard-yellow accents; error screens are a saturated bright blue. Expressive white stick-figure characters with oversized round eyes and big round hands. Playful slapstick humor, readable at a glance. Wide 16:9 composition with some calm empty space in the upper area. Absolutely no text, no letters, no numbers, no logos, no signage, no brand marks.",
+  "cast": {
+    "update": "Reference sheet of THE UPDATE character: a small, cute, glowing yellow parcel with tiny white wings, big innocent round eyes and a little shield emblem on its side (plain shape, no letters). Show flying happily, waving, and looking guilty, on a plain off-white background.",
+    "admin": "Reference sheet of the IT ADMIN: a white stick-figure character with an oversized round head, huge round tired eyes with dark circles, big round hands, messy dark hair, a teal hoodie and a lanyard ID badge (blank). Show standing, sitting slumped on a tiny stool holding a USB stick, and sipping from a giant coffee mug, on a plain off-white background."
+  },
+  "shots": [
+    {
+      "id": "c1",
+      "chapter": "The push",
+      "shot": "illustration",
+      "narration": "July nineteenth, 2024. Just after four in the morning, UTC, CrowdStrike pushes a routine little update to its Falcon security software.",
+      "image": "Night scene. On the left a big humming server tower with blinking lights launches THE UPDATE, which flies happily along a glowing network cable toward the right, where rows of desktop computers sleep peacefully wearing little night caps, with closed eyes on their dark screens. Deep blue night sky with stars.",
+      "cast": ["update"],
+      "must": ["a server tower on the left", "the winged yellow parcel character flying along a glowing cable", "rows of sleeping desktop computers wearing night caps on the right"],
+      "boxes": { "update": "the winged yellow parcel character", "pcs": "each sleeping desktop computer" },
+      "camera": [1, 1.1, "70% 50%"],
+      "fx": [
+        { "t": "glow", "box": "update", "at": "july", "color": "#f2c14e" },
+        { "t": "bob", "box": "update", "at": "july", "amp": 1.6, "speed": 5 },
+        { "t": "bob", "box": "pcs", "at": "july", "amp": 0.35, "speed": 1.4 }
+      ],
+      "callouts": [
+        { "text": "04:09 UTC", "at": "four", "x": 4, "y": 6 },
+        { "text": "Channel File 291", "at": "update", "x": 4, "y": 18, "red": true }
+      ]
+    },
+    {
+      "id": "c2",
+      "chapter": "Blue screen",
+      "shot": "illustration",
+      "narration": "Minutes later, Windows computers everywhere hit the blue screen of death. Reboot... crash. Reboot... crash.",
+      "image": "A bright open-plan office at dawn. Rows of desktop computers with cheerful pastel screens (simple abstract wallpaper, no text). Three stick-figure office workers arrive happily, one carrying a coffee, one waving, one reading a newspaper with blank pages. Large windows with sunrise light.",
+      "cast": [],
+      "must": ["rows of desktop computers with pastel screens", "three stick-figure office workers arriving", "a worker carrying a coffee cup", "sunrise light through big windows"],
+      "states": [
+        { "key": "b", "edit": "Edit this exact image: make EVERY computer screen a solid saturated bright blue showing only a big sad frowning face drawn in white lines (no text). Make the three workers freeze in shock with huge eyes and hair standing up; the coffee cup flies into the air spilling coffee. Keep everything else identical: same composition, same furniture, same colors, same camera angle." }
+      ],
+      "boxes": { "screens": "each computer screen", "workers": "each stick-figure office worker" },
+      "camera": [1.04, 1.12, "50% 45%"],
+      "fx": [
+        { "t": "reveal", "state": "b", "at": "blue", "dur": 1.4 },
+        { "t": "flicker", "box": "screens", "at": "reboot", "colors": ["#0a2a8a", "#000000", "#1f5bff"], "period": 0.9 },
+        { "t": "shake", "at": "crash", "dur": 0.5, "amp": 1.2 },
+        { "t": "bob", "box": "workers", "at": "blue", "amp": 0.6, "speed": 9 }
+      ],
+      "callouts": [
+        { "text": "Blue screen of death", "at": "death", "x": 4, "y": 6, "red": true }
+      ]
+    },
+    {
+      "id": "c3",
+      "chapter": "Chaos",
+      "shot": "illustration",
+      "narration": "Flights grounded. Hospitals back on paper. Eight and a half million machines... frozen blue.",
+      "image": "A packed airport terminal. A giant departure board and every check-in screen are solid bright blue (no text). Stick-figure passengers sleep on the floor and on piles of suitcases; one passenger builds a small fort from luggage; a stick-figure pilot sits on a bench reading an enormous blank paper map upside down. Through the big window, airplanes sit parked on the tarmac.",
+      "cast": [],
+      "must": ["a giant solid blue departure board", "passengers sleeping on the floor and suitcases", "a pilot reading a huge paper map", "parked airplanes outside the window"],
+      "boxes": { "board": "the big blue departure board", "screens": "each blue check-in screen", "sleepers": "each sleeping passenger" },
+      "camera": [1, 1.08, "40% 50%"],
+      "fx": [
+        { "t": "flicker", "box": "board", "at": "flights", "colors": ["#1f5bff", "#0a2a8a"], "period": 1.4 },
+        { "t": "flicker", "box": "screens", "at": "flights", "colors": ["#1f5bff", "#0a2a8a"], "period": 1.1 },
+        { "t": "bob", "box": "sleepers", "at": "flights", "amp": 0.3, "speed": 1.2 },
+        { "t": "counter", "at": "eight", "from": 0, "to": 8500000, "dur": 1.6, "prefix": "Machines down: ", "x": 4, "y": 6, "red": true }
+      ],
+      "callouts": []
+    },
+    {
+      "id": "c4",
+      "chapter": "The fix",
+      "shot": "illustration",
+      "narration": "The fix? Delete one tiny file. By hand. On every single machine. Good luck.",
+      "image": "THE IT ADMIN sits slumped on a tiny stool in front of an endless straight line of blue-screen desktop computers that stretches to the horizon. He holds a USB stick in one hand and a giant coffee mug in the other, staring down the line with huge tired eyes. Long dramatic perspective, warm dusty light, plenty of empty sky above.",
+      "cast": ["admin"],
+      "must": ["the tired IT admin in a teal hoodie on a tiny stool", "a USB stick in his hand", "a giant coffee mug", "an endless line of blue-screen computers to the horizon"],
+      "boxes": { "admin": "the IT admin on the stool", "pcs": "the first five blue-screen computers nearest to the admin" },
+      "camera": [1.12, 1, "20% 70%"],
+      "fx": [
+        { "t": "bob", "box": "admin", "at": "fix", "amp": 0.5, "speed": 2 },
+        { "t": "flicker", "box": "pcs", "at": "fix", "colors": ["#1f5bff", "#1a47c9"], "period": 2.2 },
+        { "t": "counter", "at": "every", "from": 1, "to": 3, "dur": 2.6, "prefix": "Fixed: ", "suffix": " of 8,500,000", "x": 4, "y": 18 }
+      ],
+      "callouts": [
+        { "text": "Delete C-00000291*.sys", "at": "delete", "x": 4, "y": 6, "red": true }
+      ]
+    }
+  ]
+}

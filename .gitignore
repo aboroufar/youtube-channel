@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+# episode media is regenerated; only small JSON is kept
+episodes/*/audio/
+episodes/*/render/
+episodes/*/package/*.png
+episodes/*/.lock

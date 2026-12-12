@@ -1,0 +1,553 @@
+{
+  "title": "The night hackers turned France's fridges into ovens",
+  "engage": false,
+  "voice_model": "eleven_v3",
+  "sources": [
+    "https://newschannel9.com/news/nation-world/cyberattacks-hit-european-supermarket-chains-and-disrupt-refrigeration-systems-10-29-2026",
+    "https://www.cbsnews.com/news/cyberattack-supermarkets-refrigerators-france-fires-food-losses/",
+    "https://www.aston-institut.com/cyberattaque-frigos-supermarches-12-octobre-2026/",
+    "https://en.wikipedia.org/wiki/2026_French_supermarket_cyber_attack"
+  ],
+  "style": "Hand-drawn comic editorial illustration, bold black ink outlines, loose watercolor wash with crosshatch shading, warm paper texture. Muted palette with teal, alarm red and mustard-yellow accents; cold fridges glow icy blue, overheated fridges glow red-orange. Expressive white stick-figure characters with oversized round eyes and big round hands; food items drawn as cute characters with faces. Cinematic lighting and depth, varied camera distance (wide, medium, close-up). Humor is subtle and observational, never slapstick. Readable at a glance. Wide 16:9 composition with calm empty space in the upper-left area. Absolutely no text, no letters, no numbers, no logos, no signage, no brand marks, no price tags with numbers.",
+  "cast": {
+    "hacker": "Reference sheet of THE HACKER: a mysterious figure in an oversized dark grey hoodie, face completely hidden in shadow except two small glowing teal eyes, carrying a slim laptop with a blank lid. Show sitting cross-legged typing, standing, and strolling casually with hands in pockets, on a plain off-white background.",
+    "manager": "Reference sheet of THE STORE MANAGER: a white stick-figure character with an oversized round head, huge round eyes, big round hands, a neat side parting of brown hair, wearing a green supermarket apron over a white shirt and a blank name badge. Show front view, shocked pose with hair blown back, and holding his nose, on a plain off-white background."
+  },
+  "music": "Minimal cinematic documentary underscore for a 40-second true story about hackers. Starts with sparse, quiet low piano notes over a soft night ambience; tension builds with a low pulsing synth and soft ticking; swells gently in the middle; thins out to an unresolved, slightly ominous ending. No vocals, no drum kit, subtle, mixed to sit under a narrator.",
+  "sfx": {
+    "night": [
+      "Empty supermarket at night, steady low hum of refrigerators, faint distant traffic, very quiet",
+      6
+    ],
+    "typing": [
+      "Soft fast typing on a laptop keyboard in a quiet room",
+      3
+    ],
+    "relay": [
+      "A single heavy electrical relay click followed by a refrigeration compressor shutting down with a fading hum",
+      3
+    ],
+    "drip": [
+      "Slow water drips from melting ice falling onto a metal shelf, quiet",
+      4
+    ],
+    "fire": [
+      "Small fire crackling inside a metal cabinet, a smoke alarm beeping in the distance",
+      4
+    ],
+    "door": [
+      "Automatic supermarket sliding doors opening",
+      2
+    ],
+    "impact": [
+      "One soft, deep cinematic low impact hit with a long tail, subtle",
+      3
+    ],
+    "drone": [
+      "Low ominous cinematic drone slowly swelling, subtle",
+      5
+    ]
+  },
+  "thumbnail": {
+    "image": "YouTube thumbnail composition. On the left, THE HACKER in deep shadow, laptop open, glowing teal eyes. On the right, a supermarket freezer glowing red-hot from inside, ice cream melting out of its door, steam rising. Dramatic high-contrast lighting, bold simple shapes, a large calm dark area across the top third for a headline.",
+    "cast": [
+      "hacker"
+    ],
+    "must": [
+      "the hooded hacker with a laptop on the left",
+      "a red-hot glowing freezer with melting ice cream on the right",
+      "a large empty dark area across the top"
+    ],
+    "text": "THEY HACKED THE FRIDGES",
+    "titles": [
+      "Hackers Turned 700 French Supermarket Fridges Into Ovens",
+      "One Word Shut Down 700 Supermarkets",
+      "The Strangest Cyberattack of 2026"
+    ]
+  },
+  "shots": [
+    {
+      "id": "b1",
+      "chapter": "One word",
+      "shot": "illustration",
+      "say": "[quietly] On a Sunday night in October, hundreds of supermarkets across France got a message. Not from their managers... from a stranger. And it was just one word.",
+      "voice": {
+        "v3_stability": 0.5,
+        "stability": 0.45,
+        "style": 0.3
+      },
+      "callouts": [
+        {
+          "text": "Sunday, 11 October 2026",
+          "at": "sunday",
+          "x": 4,
+          "y": 6
+        }
+      ],
+      "cuts": [
+        {
+          "id": "c_ext",
+          "shot": "wide",
+          "image": "A single wide establishing shot at night, completely deserted: an ordinary supermarket seen from its empty car park, nobody anywhere, no characters at all. Lights off inside except the faint blue glow of freezer cases through the glass front, a blank unlit sign panel over the entrance, one street lamp, light drizzle on the asphalt. Calm, quiet, a little lonely.",
+          "cast": [],
+          "must": [
+            "a supermarket front at night seen from an empty car park",
+            "no people or characters anywhere",
+            "faint blue glow from freezers through the glass",
+            "one street lamp with drizzle",
+            "a blank sign panel with no letters"
+          ],
+          "camera": [
+            1,
+            1.08,
+            "50% 55%"
+          ],
+          "fx": [
+            {
+              "t": "sfx",
+              "s": "night",
+              "at": "on",
+              "vol": 0.5
+            }
+          ]
+        },
+        {
+          "id": "c_hands",
+          "shot": "close-up",
+          "at": "stranger",
+          "image": "Close-up of THE HACKER's hands in grey hoodie sleeves typing on the laptop in a dark room; the laptop screen faces away and lights the hands with cold teal light; a mug and a tangle of cables beside it.",
+          "cast": [
+            "hacker"
+          ],
+          "must": [
+            "close-up of hands in grey hoodie sleeves typing on a laptop",
+            "cold teal light on the hands",
+            "the screen facing away so its content is not visible"
+          ],
+          "camera": [
+            1.05,
+            1.15,
+            "50% 60%"
+          ],
+          "fx": [
+            {
+              "t": "sfx",
+              "s": "typing",
+              "at": "stranger",
+              "vol": 0.6
+            }
+          ]
+        }
+      ],
+      "narration": "On a Sunday night in October, hundreds of supermarkets across France got a message. Not from their managers... from a stranger. And it was just one word."
+    },
+    {
+      "id": "b2",
+      "chapter": "Defrost",
+      "shot": "illustration",
+      "say": "[serious] Defrost. [pause] The fridges did exactly what they were told... and they kept doing it. All night.",
+      "voice": {
+        "v3_stability": 0.5,
+        "stability": 0.45,
+        "style": 0.3
+      },
+      "callouts": [
+        {
+          "text": "DEFROST",
+          "at": "defrost",
+          "x": 4,
+          "y": 6,
+          "red": true
+        }
+      ],
+      "cuts": [
+        {
+          "id": "c_led",
+          "shot": "extreme close-up",
+          "image": "One single full-frame panel (not split, no other scenes): an extreme close-up of an old grey refrigeration control box on a bare concrete back-room wall, scuffed metal, a few plain unlabeled round buttons, a bundle of cables hanging out of the bottom, and a single small status light glowing green. Dim blue night light, nobody in the scene, no products, no text anywhere.",
+          "cast": [],
+          "must": [
+            "a single full-frame panel showing only the control box on a wall",
+            "a single small green status light",
+            "plain unlabeled buttons",
+            "no people, no products, no other scene",
+            "no letters or words anywhere"
+          ],
+          "states": [
+            {
+              "key": "b",
+              "edit": "Edit this exact image: the small status light is now bright red and glowing, casting a soft red glow on the metal around it. Keep everything else identical."
+            }
+          ],
+          "boxes": {
+            "led": "the small status light"
+          },
+          "camera": [
+            1.12,
+            1.18,
+            "50% 50%"
+          ],
+          "fx": [
+            {
+              "t": "silence",
+              "at": "defrost",
+              "before": 0.9,
+              "dur": 1.6
+            },
+            {
+              "t": "reveal",
+              "state": "b",
+              "at": "defrost",
+              "dur": 0.25
+            },
+            {
+              "t": "sfx",
+              "s": "relay",
+              "at": "defrost",
+              "vol": 0.8
+            },
+            {
+              "t": "glow",
+              "box": "led",
+              "at": "defrost",
+              "color": "#e2412b"
+            }
+          ]
+        },
+        {
+          "id": "f1",
+          "image": "Night inside a closed supermarket. A long aisle of refrigerated display cases glows icy blue, covered in frost. Inside them, frozen food characters sleep peacefully: ice cream tubs wearing tiny night caps, cheese wheels tucked under little blankets, a frozen pizza snoring. On the wall at the end of the aisle hangs an old grey control box with a small blinking light. A glowing dotted signal line runs from that box out through a high window. In a round comic inset panel in the top-right corner, THE HACKER sits on a dark rooftop typing on the laptop, eyes glowing.",
+          "cast": [
+            "hacker"
+          ],
+          "must": [
+            "an aisle of icy-blue frosted fridge cases",
+            "sleeping frozen food characters with night caps or blankets",
+            "an old grey control box on the wall with a blinking light",
+            "a round inset panel in the top-right showing the hooded hacker with a laptop",
+            "a dotted signal line from the box to a window"
+          ],
+          "boxes": {
+            "controller": "the grey control box on the wall",
+            "hacker": "the hooded hacker in the round inset panel",
+            "fridges": "each refrigerated display case"
+          },
+          "camera": [
+            1,
+            1.1,
+            "50% 55%"
+          ],
+          "states": [
+            {
+              "key": "b",
+              "edit": "Edit this exact image: the fridge cases now glow hot red-orange instead of icy blue, the frost is melting into drips and puddles, and every food character has woken up in alarm with huge eyes, sweat drops and night caps flying off. The control box light is now bright red. Keep everything else identical: same composition, same aisle, same inset panel, same camera angle."
+            }
+          ],
+          "at": "fridges",
+          "fx": [
+            {
+              "t": "reveal",
+              "state": "b",
+              "at": "exactly",
+              "dur": 1.8
+            }
+          ]
+        },
+        {
+          "id": "c_drip",
+          "shot": "close-up",
+          "at": "kept",
+          "image": "Close-up inside a freezer case at night: the frost is melting into drips, a row of ice cream tubs sweating and slowly slumping, one lid sliding off, a puddle spreading across the shelf, warm orange light creeping in.",
+          "cast": [],
+          "must": [
+            "melting frost with drips",
+            "sweating, slumping ice cream tubs",
+            "a puddle spreading on the shelf"
+          ],
+          "camera": [
+            1.04,
+            1.14,
+            "50% 60%"
+          ],
+          "fx": [
+            {
+              "t": "sfx",
+              "s": "drip",
+              "at": "kept",
+              "vol": 0.6
+            }
+          ]
+        }
+      ],
+      "narration": "Defrost. The fridges did exactly what they were told... and they kept doing it. All night."
+    },
+    {
+      "id": "b3",
+      "chapter": "Fifty degrees",
+      "shot": "illustration",
+      "say": "By Monday morning, some cases had hit fifty degrees Celsius. [dry] That's not a fridge anymore... that's an oven. [serious] And in a few stores, there were fires.",
+      "voice": {
+        "v3_stability": 0.5,
+        "stability": 0.45,
+        "style": 0.3
+      },
+      "callouts": [],
+      "cuts": [
+        {
+          "id": "c_heat",
+          "shot": "wide",
+          "image": "A long, dark supermarket freezer aisle at dawn, seen down its length: every freezer case glows a deep orange-red from inside, frost on the glass has turned into streaming condensation and drips, faint heat haze and wisps of steam rise from the open-top chest freezers, a few melted ice cream tubs slumped inside. Empty of people, quiet, ominous.",
+          "cast": [],
+          "must": [
+            "a long freezer aisle seen down its length",
+            "freezer cases glowing orange-red from inside",
+            "condensation dripping down the glass and steam rising",
+            "no people"
+          ],
+          "camera": [
+            1,
+            1.12,
+            "50% 55%"
+          ],
+          "fx": [
+            {
+              "t": "counter",
+              "at": "fifty",
+              "from": 4,
+              "to": 50,
+              "dur": 1.2,
+              "prefix": "Inside the cases: ",
+              "suffix": " °C",
+              "x": 4,
+              "y": 6,
+              "red": true
+            }
+          ]
+        },
+        {
+          "id": "c_oven",
+          "shot": "close-up",
+          "at": "oven",
+          "image": "Close-up of a frozen pizza character lying inside a freezer that now glows red-hot like an oven; its cheese is bubbling, steam curls off it, and it looks up with a resigned, unimpressed expression.",
+          "cast": [],
+          "must": [
+            "a frozen pizza character inside a red-hot glowing freezer",
+            "bubbling cheese and rising steam",
+            "a resigned expression"
+          ],
+          "camera": [
+            1,
+            1.12,
+            "50% 50%"
+          ],
+          "fx": []
+        },
+        {
+          "id": "c_fire",
+          "shot": "medium",
+          "at": "fires",
+          "image": "Medium shot of a dark supermarket aisle: one refrigerated display case has small orange flames and black smoke curling out from behind its bottom grille, a ceiling sprinkler has started spraying, water hissing on the hot metal.",
+          "cast": [],
+          "must": [
+            "a display case with small flames and black smoke at its base",
+            "a ceiling sprinkler spraying water",
+            "a dark supermarket aisle"
+          ],
+          "boxes": {
+            "fire": "the flames at the base of the display case"
+          },
+          "camera": [
+            1,
+            1.1,
+            "40% 65%"
+          ],
+          "fx": [
+            {
+              "t": "sfx",
+              "s": "fire",
+              "at": "fires",
+              "vol": 0.6
+            },
+            {
+              "t": "glow",
+              "box": "fire",
+              "at": "fires",
+              "color": "#ff9a1f"
+            }
+          ]
+        }
+      ],
+      "narration": "By Monday morning, some cases had hit fifty degrees Celsius. That's not a fridge anymore... that's an oven. And in a few stores, there were fires."
+    },
+    {
+      "id": "b4",
+      "chapter": "Monday",
+      "shot": "illustration",
+      "say": "[softly] When staff opened up on Monday, the cold aisles were warm. Around seven hundred supermarkets had been hit. Fresh food, frozen food... all of it, thrown away.",
+      "voice": {
+        "v3_stability": 0.5,
+        "stability": 0.45,
+        "style": 0.3
+      },
+      "callouts": [],
+      "cuts": [
+        {
+          "id": "f3",
+          "image": "Morning at a supermarket entrance. THE STORE MANAGER and two stick-figure employees pull open the sliding glass doors and a huge wave of hot steam blasts out at them: hair blown back, eyes watering, one employee's glasses fogged white. To the right, in the car park, two overflowing dumpsters are piled sky-high with spoiled food: cheese, blank milk cartons, melted ice cream tubs, sad vegetables, with flies buzzing.",
+          "cast": [
+            "manager"
+          ],
+          "must": [
+            "the store manager in a green apron at open sliding doors",
+            "a big wave of steam blasting out of the store",
+            "staff with hair blown back",
+            "overflowing dumpsters piled with spoiled food on the right"
+          ],
+          "boxes": {
+            "staff": "each staff member at the door",
+            "steam": "the cloud of steam",
+            "bins": "the overflowing dumpsters"
+          },
+          "camera": [
+            1,
+            1.06,
+            "40% 55%"
+          ],
+          "fx": [
+            {
+              "t": "sfx",
+              "s": "door",
+              "at": "staff",
+              "vol": 0.6
+            },
+            {
+              "t": "counter",
+              "at": "seven",
+              "from": 0,
+              "to": 700,
+              "dur": 1.3,
+              "prefix": "~",
+              "suffix": " stores",
+              "big": true,
+              "red": true
+            },
+            {
+              "t": "sfx",
+              "s": "impact",
+              "at": "seven",
+              "vol": 0.7
+            }
+          ]
+        },
+        {
+          "id": "c_bins",
+          "shot": "close-up",
+          "at": "fresh",
+          "image": "Close-up behind the store in grey morning light: THE STORE MANAGER in his green apron tips a crate of spoiled fresh and frozen food into an overflowing dumpster, his face tired and resigned; a melted ice cream tub slides off the top of the pile.",
+          "cast": [
+            "manager"
+          ],
+          "must": [
+            "the store manager in a green apron tipping a crate into a dumpster",
+            "an overflowing pile of spoiled food",
+            "a tired, resigned face"
+          ],
+          "camera": [
+            1.08,
+            1,
+            "50% 50%"
+          ],
+          "fx": []
+        }
+      ],
+      "narration": "When staff opened up on Monday, the cold aisles were warm. Around seven hundred supermarkets had been hit. Fresh food, frozen food... all of it, thrown away."
+    },
+    {
+      "id": "b5",
+      "chapter": "The way in",
+      "shot": "illustration",
+      "say": "[thoughtful] And the way in? Old refrigeration controllers, still connected to the internet... that no longer get security updates. [quietly] And France isn't the only country still running them.",
+      "voice": {
+        "v3_stability": 0.5,
+        "stability": 0.45,
+        "style": 0.3
+      },
+      "callouts": [
+        {
+          "text": "Old Danfoss and Copeland controllers",
+          "at": "old",
+          "x": 4,
+          "y": 6
+        },
+        {
+          "text": "No security updates",
+          "at": "updates",
+          "x": 4,
+          "y": 26,
+          "red": true
+        }
+      ],
+      "cuts": [
+        {
+          "id": "f4",
+          "image": "A dusty back room. On the wall hangs an old beige controller box drawn as a sleepy grandpa character with a grey mustache, a cane and cobwebs on top; its little door hangs wide open. A bright cable runs from it straight into a giant glowing globe on the right. THE HACKER strolls casually out of the globe toward the open box, hands in pockets, across a plain doormat decorated only with a simple heart shape (no words). Dust motes in a beam of light.",
+          "cast": [
+            "hacker"
+          ],
+          "must": [
+            "an old beige controller box on the wall drawn as a sleepy grandpa with a mustache",
+            "cobwebs on the box",
+            "the box's little door hanging open",
+            "a cable from the box into a giant glowing globe",
+            "the hooded hacker strolling toward the box",
+            "a plain doormat with a heart shape and no words"
+          ],
+          "boxes": {
+            "controller": "the old beige cabinet on the LEFT with a sleepy grandpa face and grey mustache (not the screen on the wall)",
+            "hacker": "the hooded hacker",
+            "globe": "the glowing globe"
+          },
+          "camera": [
+            1.08,
+            1,
+            "25% 50%"
+          ],
+          "fx": [
+            {
+              "t": "glow",
+              "box": "controller",
+              "at": "old",
+              "color": "#f2c14e"
+            }
+          ]
+        },
+        {
+          "id": "c_map",
+          "shot": "wide",
+          "at": "france",
+          "image": "A dark world map drawn in ink and watercolor, continents in muted tones on deep navy, many small glowing amber dots scattered across Europe, North America, South Africa and other regions, a few dots pulsing brighter. No borders labels, no text.",
+          "cast": [],
+          "must": [
+            "a dark world map",
+            "many small glowing amber dots across several continents",
+            "no labels or text"
+          ],
+          "camera": [
+            1.18,
+            1,
+            "50% 45%"
+          ],
+          "fx": [
+            {
+              "t": "sfx",
+              "s": "drone",
+              "at": "france",
+              "vol": 0.6
+            }
+          ]
+        }
+      ],
+      "narration": "And the way in? Old refrigeration controllers, still connected to the internet... that no longer get security updates. And France isn't the only country still running them."
+    }
+  ]
+}

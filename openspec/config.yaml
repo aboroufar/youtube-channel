@@ -1,0 +1,58 @@
+schema: spec-driven
+
+context: |
+  Product: an AI-automated YouTube channel explaining major real-world incidents
+  (cloud outages like AWS us-east-1, CrowdStrike 2024, security breaches, infra disasters)
+  with animated, narrated English videos: deep dives (8-15 min), countdowns (15-22 min), and Shorts.
+  Visual style follows the reference channel Vid-Core's production model (not its art): AI-generated
+  comic/editorial illustrations (ink and wash) with a recurring host avatar and stick-figure cast,
+  animated in 2D (layers, parallax, effects). All on-screen text is native layers, never inside generated art.
+  Stack: Python 3.12 orchestrator; Remotion (Node) is called as a render step only.
+  Animation is hybrid: AI illustrated panels animated by Remotion, illustrated diagrams with native labels, rare AI video.
+  Pipeline runs unattended but MUST pause at human approval gates (topic+script, final video) before upload.
+  Every factual claim in a script must trace to a cited public source (postmortem, news, status page).
+  Each external AI/API provider sits behind one small interface so it can be swapped.
+  Secrets come from environment variables only; never committed.
+  channel/production-standard.md is the binding production standard (story, voice acting, visuals,
+  attention, sound, editing, presentation, quality control). Every stage and its QC must satisfy it;
+  quality wins over speed and over full automation.
+  Version 1 baseline: demo/fridge-attack-2026 (storyboard JSON, word-timed narration, timeline sync,
+  before/after panels, event-driven effects, player). Version 2 changes build on it; keep what works.
+
+# Project context (optional)
+# Add only constraints that should guide OpenSpec artifacts and workflows.
+# Include constraints an agent cannot infer by reading the code.
+# Keep general project documentation and discoverable codebase facts out.
+# Example:
+#   context: |
+#     Designs and tasks must cover Windows, macOS, and Linux
+#     Write all artifacts in Spanish
+
+rules:
+  proposal:
+    - State what is out of scope
+  tasks:
+    - Break tasks into chunks of max 2 hours
+    - Every change ends with a task that runs it end to end on the sample episode
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always state what is out of scope
+#     tasks:
+#       - Break tasks into chunks of max 2 hours
+
+# Per-operation guidance (optional)
+# Add advisory guidance for how apply and archive work should be conducted.
+# This is separate from artifact rules above.
+# Example:
+#   operations:
+#     apply:
+#       guidance:
+#         - Keep test summaries concise
+#     archive:
+#       guidance:
+#         - Summarize the archive outcome before finishing
