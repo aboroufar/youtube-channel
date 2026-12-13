@@ -17,8 +17,19 @@ The stage SHALL write `script/emotion_map.json` with one entry per narration sen
 - **WHEN** the map is built for the fridge-attack episode
 - **THEN** the opening is quiet and mysterious, "Defrost" is slow and deliberate with a pause before it, the rising heat is stronger and faster, the fire is urgent, the 700 stores line is serious and weighted, and the ending is calm and thoughtful
 
+### Requirement: Voice direction is mandatory for every story section
+When voice acting is enabled, every beat SHALL carry a `voice_direction` with emotion, intensity (1-5), speed, pitch level and variation, delivery, ordered pauses after named words, and performance notes; voicing SHALL refuse to run while any beat lacks one, and a human-written direction SHALL be kept exactly.
+
+#### Scenario: Missing direction
+- **WHEN** voice acting is on and beat b3 has no voice_direction
+- **THEN** the map writer fills it, writes it back into the storyboard, and voicing is refused if it is still missing
+
+#### Scenario: Pause after a named word
+- **WHEN** b1's direction asks for 650 ms after "managers"
+- **THEN** the silence between "managers" and the next word measures 650 ms ±20 ms in the word timings
+
 ### Requirement: Smooth arc and no overacting
-Adjacent sentences SHALL NOT differ in energy by more than 0.4 unless the later one is marked a turning point. No more than 20% of sentences SHALL have energy above 0.8, and only delivery tags from the channel whitelist SHALL be used.
+Adjacent sentences SHALL NOT differ in energy by more than 0.4 unless the later one is marked a turning point. No more than 20% of sentences (and always at least one) MAY have energy above 0.8, and only delivery tags from the channel whitelist SHALL be used.
 
 #### Scenario: Shouting requested
 - **WHEN** the map asks for a "shouts" tag

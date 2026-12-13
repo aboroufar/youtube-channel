@@ -326,7 +326,49 @@ def make_voice(sb, force, manifest):
         MANIFEST.write_text(json.dumps(manifest, indent=1))
 
 
+def make_acting(sb, force, manifest):
+    """Voice-acting mode: an emotion map directs every sentence (ytp.emotion), performed and measured per sentence."""
+    sys.path.insert(0, str(HERE.parent / "src"))
+    from ytp import emotion as E, providers
+    root = HERE.parent
+    beats = {s["id"]: s["narration"] for s in sb["shots"]}
+    mp = EP / "emotion_map.json"
+    given = {s["id"]: s["voice_direction"] for s in sb["shots"] if s.get("voice_direction")}
+    if force or not mp.exists():
+        print(f"acting: writing the emotion map ({len(given)} beat directions given, {len(beats) - len(given)} to write)")
+        standard = (root / "channel" / "production-standard.md").read_text()
+        mp.write_text(E.write_map(beats, providers.get("llm"), standard=standard, given=given).model_dump_json(indent=2))
+    emap = E.EmotionMap.model_validate_json(mp.read_text())
+    # voice_direction is mandatory with voice_acting: the storyboard always shows the direction each beat is performed with
+    for s in sb["shots"]:
+        if s["id"] in emap.beats:
+            s["voice_direction"] = emap.beats[s["id"]].model_dump()
+    (EP / "storyboard.json").write_text(json.dumps(sb, indent=2, ensure_ascii=False))
+    missing = [s["id"] for s in sb["shots"] if not s.get("voice_direction")]
+    errs = E.validate(emap, beats) + [f"beat {m} has no voice_direction" for m in missing]
+    if errs:
+        sys.exit("voice acting refused: " + "; ".join(errs))
+    print(f"acting: performing {len(emap.sentences)} sentences")
+    out = E.perform(emap, providers.get("tts"), E.load_pronunciations(root / "channel" / "pronunciations.yaml"))
+    E.normalize(out)
+    for b, v in out.items():
+        wav = ASSETS / f"{b}.wav"
+        wav.write_bytes(E.wav_bytes(v["audio"]))
+        manifest.setdefault(b, {}).update(audio=wav.name, dur=round(len(v["audio"]) / E.RATE + 0.15, 3), words=v["words"],
+                                          acting=v["report"], pauses=v.get("pauses", []))
+        for r in v["report"]:
+            print(f"  {'ok ' if r['ok'] else 'OFF'} {r['measured_wpm']:>3}/{r['target_wpm']} wpm  revoiced {r['revoiced']}  {r['text'][:60]}")
+    MANIFEST.write_text(json.dumps(manifest, indent=1))
+
+
 def check_storyboard(sb):
+    if sb.get("voice_acting"):
+        sys.path.insert(0, str(HERE.parent / "src"))
+        from ytp.emotion import BeatDirection, validate_beat
+        for s in sb["shots"]:
+            if s.get("voice_direction"):
+                errs = validate_beat(s["id"], BeatDirection.model_validate(s["voice_direction"]), s["narration"])
+                assert not errs, "; ".join(errs)
     ids = [c["id"] for c in cuts(sb)] + [s["id"] for s in sb["shots"] if s.get("cuts")]
     assert len(ids) == len(set(ids)), "beat and cut ids must be unique"
     for s in sb["shots"]:
@@ -378,7 +420,7 @@ def main():
         if any(report.values()):
             print("Review these shots by eye:", {k: v for k, v in report.items() if v})
     if only in (None, "voice"):
-        make_voice(sb, force, manifest)
+        (make_acting if sb.get("voice_acting") else make_voice)(sb, force, manifest)
     if only in (None, "audio"):
         make_audio(sb, force, manifest)
     # record image filenames so the player knows png vs jpg

@@ -1,0 +1,446 @@
+{
+  "beats": {
+    "b1": {
+      "emotion": "Mysterious curiosity",
+      "intensity": 3,
+      "speed": 0.85,
+      "pitch": {
+        "level": "slightly_low",
+        "variation": "subtle"
+      },
+      "delivery": "Restrained investigative documentary narration",
+      "pauses": [
+        {
+          "after": "October",
+          "duration_ms": 350
+        },
+        {
+          "after": "message",
+          "duration_ms": 500
+        },
+        {
+          "after": "managers",
+          "duration_ms": 650
+        }
+      ],
+      "performance_notes": "Build suspense gradually. Lower the pitch slightly before the final reveal."
+    },
+    "b2": {
+      "emotion": "Tense revelation",
+      "intensity": 4,
+      "speed": 0.9,
+      "pitch": {
+        "level": "neutral",
+        "variation": "expressive"
+      },
+      "delivery": "Sharp, dramatic realization",
+      "pauses": [
+        {
+          "after": "Defrost",
+          "duration_ms": 1200
+        },
+        {
+          "after": "told",
+          "duration_ms": 600
+        }
+      ],
+      "performance_notes": "Deliver the single word 'Defrost' with chilling finality. Let the implication hang in the air."
+    },
+    "b3": {
+      "emotion": "Urgent escalation",
+      "intensity": 4,
+      "speed": 1.1,
+      "pitch": {
+        "level": "slightly_high",
+        "variation": "expressive"
+      },
+      "delivery": "Fast-paced, alarming documentary style",
+      "pauses": [
+        {
+          "after": "morning",
+          "duration_ms": 300
+        },
+        {
+          "after": "anymore",
+          "duration_ms": 500
+        }
+      ],
+      "performance_notes": "Increase the pace to reflect the rising temperature and danger. Hit the word 'oven' hard."
+    },
+    "b4": {
+      "emotion": "Somber aftermath",
+      "intensity": 2,
+      "speed": 0.8,
+      "pitch": {
+        "level": "slightly_low",
+        "variation": "flat"
+      },
+      "delivery": "Quiet, reflective devastation",
+      "pauses": [
+        {
+          "after": "Monday",
+          "duration_ms": 400
+        },
+        {
+          "after": "food",
+          "duration_ms": 500
+        },
+        {
+          "after": "it",
+          "duration_ms": 400
+        }
+      ],
+      "performance_notes": "Drop the energy. Sound slightly hollow and regretful about the sheer scale of the waste."
+    },
+    "b5": {
+      "emotion": "Ominous warning",
+      "intensity": 3,
+      "speed": 0.9,
+      "pitch": {
+        "level": "low",
+        "variation": "subtle"
+      },
+      "delivery": "Chilling, direct-to-viewer warning",
+      "pauses": [
+        {
+          "after": "in",
+          "duration_ms": 800
+        },
+        {
+          "after": "internet",
+          "duration_ms": 600
+        }
+      ],
+      "performance_notes": "Shift from storytelling to a direct, unsettling warning. End on a lingering, unresolved note."
+    }
+  },
+  "sentences": [
+    {
+      "beat": "b1",
+      "text": "On a Sunday night in October, hundreds of supermarkets across France got a message.",
+      "emotion": "quiet, mysterious",
+      "energy": 0.4,
+      "pace": "natural",
+      "wpm": 165,
+      "pitch": "neutral",
+      "volume_db": -1.0,
+      "breath": false,
+      "pause_before_ms": 0,
+      "pause_after_ms": 500,
+      "emphasis": [
+        "message"
+      ],
+      "tags": [
+        "curious",
+        "quietly"
+      ],
+      "turning_point": false,
+      "note": "Establish the setting with a hint of mystery."
+    },
+    {
+      "beat": "b1",
+      "text": "Not from their managers... from a stranger.",
+      "emotion": "suspenseful",
+      "energy": 0.5,
+      "pace": "slow",
+      "wpm": 150,
+      "pitch": "lower",
+      "volume_db": -1.0,
+      "breath": false,
+      "pause_before_ms": 0,
+      "pause_after_ms": 800,
+      "emphasis": [
+        "stranger"
+      ],
+      "tags": [
+        "slowly",
+        "tense"
+      ],
+      "turning_point": false,
+      "note": "Build the suspense, lean into the ellipsis."
+    },
+    {
+      "beat": "b1",
+      "text": "And it was just one word.",
+      "emotion": "anticipatory",
+      "energy": 0.6,
+      "pace": "slow",
+      "wpm": 145,
+      "pitch": "lower",
+      "volume_db": -2.0,
+      "breath": true,
+      "pause_before_ms": 0,
+      "pause_after_ms": 1200,
+      "emphasis": [
+        "one word"
+      ],
+      "tags": [
+        "softly",
+        "deliberately"
+      ],
+      "turning_point": false,
+      "note": "Maximum suspense right before the reveal."
+    },
+    {
+      "beat": "b2",
+      "text": "Defrost.",
+      "emotion": "sharp, chilling",
+      "energy": 0.8,
+      "pace": "slow",
+      "wpm": 140,
+      "pitch": "lower",
+      "volume_db": 1.0,
+      "breath": false,
+      "pause_before_ms": 0,
+      "pause_after_ms": 1500,
+      "emphasis": [
+        "Defrost"
+      ],
+      "tags": [
+        "serious",
+        "deliberately"
+      ],
+      "turning_point": true,
+      "note": "The hook reveal. Deliver cold and hard."
+    },
+    {
+      "beat": "b2",
+      "text": "The fridges did exactly what they were told... and they kept doing it.",
+      "emotion": "disbelief",
+      "energy": 0.7,
+      "pace": "natural",
+      "wpm": 170,
+      "pitch": "neutral",
+      "volume_db": 0.0,
+      "breath": false,
+      "pause_before_ms": 0,
+      "pause_after_ms": 600,
+      "emphasis": [
+        "kept doing"
+      ],
+      "tags": [
+        "tense"
+      ],
+      "turning_point": false,
+      "note": "Shift from the single word to the ongoing action."
+    },
+    {
+      "beat": "b2",
+      "text": "All night.",
+      "emotion": "grim realization",
+      "energy": 0.6,
+      "pace": "slow",
+      "wpm": 145,
+      "pitch": "lower",
+      "volume_db": -1.0,
+      "breath": false,
+      "pause_before_ms": 0,
+      "pause_after_ms": 1000,
+      "emphasis": [
+        "All night"
+      ],
+      "tags": [
+        "slowly",
+        "quietly"
+      ],
+      "turning_point": false,
+      "note": "Let the duration sink in."
+    },
+    {
+      "beat": "b3",
+      "text": "By Monday morning, some cases had hit fifty degrees Celsius.",
+      "emotion": "alarmed",
+      "energy": 0.75,
+      "pace": "brisk",
+      "wpm": 190,
+      "pitch": "higher",
+      "volume_db": 1.0,
+      "breath": true,
+      "pause_before_ms": 0,
+      "pause_after_ms": 400,
+      "emphasis": [
+        "fifty degrees"
+      ],
+      "tags": [
+        "urgent"
+      ],
+      "turning_point": false,
+      "note": "Pick up the pace to show the escalating danger."
+    },
+    {
+      "beat": "b3",
+      "text": "That's not a fridge anymore... that's an oven.",
+      "emotion": "stark contrast",
+      "energy": 0.85,
+      "pace": "natural",
+      "wpm": 175,
+      "pitch": "neutral",
+      "volume_db": 2.0,
+      "breath": false,
+      "pause_before_ms": 0,
+      "pause_after_ms": 800,
+      "emphasis": [
+        "an oven"
+      ],
+      "tags": [
+        "serious",
+        "tense"
+      ],
+      "turning_point": true,
+      "note": "The impact of the temperature rise."
+    },
+    {
+      "beat": "b3",
+      "text": "And in a few stores, there were fires.",
+      "emotion": "grave",
+      "energy": 0.7,
+      "pace": "slow",
+      "wpm": 155,
+      "pitch": "lower",
+      "volume_db": 0.0,
+      "breath": false,
+      "pause_before_ms": 0,
+      "pause_after_ms": 1200,
+      "emphasis": [
+        "fires"
+      ],
+      "tags": [
+        "serious",
+        "quietly"
+      ],
+      "turning_point": false,
+      "note": "Drop the pitch for the most severe consequence."
+    },
+    {
+      "beat": "b4",
+      "text": "When staff opened up on Monday, the cold aisles were warm.",
+      "emotion": "somber",
+      "energy": 0.4,
+      "pace": "natural",
+      "wpm": 160,
+      "pitch": "neutral",
+      "volume_db": -1.0,
+      "breath": true,
+      "pause_before_ms": 0,
+      "pause_after_ms": 600,
+      "emphasis": [
+        "warm"
+      ],
+      "tags": [
+        "sighs",
+        "dry"
+      ],
+      "turning_point": false,
+      "note": "A depressing contrast to what should be."
+    },
+    {
+      "beat": "b4",
+      "text": "Around seven hundred supermarkets had been hit.",
+      "emotion": "factual devastation",
+      "energy": 0.5,
+      "pace": "natural",
+      "wpm": 170,
+      "pitch": "neutral",
+      "volume_db": 0.0,
+      "breath": false,
+      "pause_before_ms": 0,
+      "pause_after_ms": 500,
+      "emphasis": [
+        "seven hundred"
+      ],
+      "tags": [
+        "serious"
+      ],
+      "turning_point": false,
+      "note": "Emphasize the massive scale of the attack."
+    },
+    {
+      "beat": "b4",
+      "text": "Fresh food, frozen food... all of it, thrown away.",
+      "emotion": "regretful",
+      "energy": 0.4,
+      "pace": "slow",
+      "wpm": 150,
+      "pitch": "lower",
+      "volume_db": -2.0,
+      "breath": false,
+      "pause_before_ms": 0,
+      "pause_after_ms": 1000,
+      "emphasis": [
+        "thrown away"
+      ],
+      "tags": [
+        "slowly",
+        "softly"
+      ],
+      "turning_point": false,
+      "note": "The sad reality of the waste."
+    },
+    {
+      "beat": "b5",
+      "text": "And the way in?",
+      "emotion": "inquisitive",
+      "energy": 0.5,
+      "pace": "natural",
+      "wpm": 165,
+      "pitch": "higher",
+      "volume_db": 0.0,
+      "breath": true,
+      "pause_before_ms": 0,
+      "pause_after_ms": 800,
+      "emphasis": [
+        "way in"
+      ],
+      "tags": [
+        "curious",
+        "thoughtful"
+      ],
+      "turning_point": false,
+      "note": "Pivot to the technical explanation."
+    },
+    {
+      "beat": "b5",
+      "text": "Old refrigeration controllers, still connected to the internet... that no longer get security updates.",
+      "emotion": "cautionary",
+      "energy": 0.6,
+      "pace": "natural",
+      "wpm": 175,
+      "pitch": "neutral",
+      "volume_db": 0.0,
+      "breath": false,
+      "pause_before_ms": 0,
+      "pause_after_ms": 600,
+      "emphasis": [
+        "security updates"
+      ],
+      "tags": [
+        "serious",
+        "deliberately"
+      ],
+      "turning_point": false,
+      "note": "Explain the vulnerability clearly."
+    },
+    {
+      "beat": "b5",
+      "text": "And France isn't the only country still running them.",
+      "emotion": "ominous warning",
+      "energy": 0.7,
+      "pace": "slow",
+      "wpm": 155,
+      "pitch": "lower",
+      "volume_db": 1.0,
+      "breath": false,
+      "pause_before_ms": 0,
+      "pause_after_ms": 1000,
+      "emphasis": [
+        "only country"
+      ],
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "turning_point": true,
+      "note": "Leave the audience with a lingering sense of threat."
+    }
+  ]
+}

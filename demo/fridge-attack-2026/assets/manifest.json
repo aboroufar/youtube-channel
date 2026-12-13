@@ -620,643 +620,878 @@
   "img": "thumb.jpg"
  },
  "b1": {
-  "dur": 10.71,
+  "dur": 13.565,
   "words": [
    [
     "On",
-    0.069,
-    0.08
+    0.03,
+    0.048
    ],
    [
     "a",
-    0.16,
-    0.24
+    0.088,
+    0.128
    ],
    [
     "Sunday",
-    0.286,
-    0.56
+    0.185,
+    0.528
    ],
    [
     "night",
-    0.613,
-    0.88
+    0.581,
+    0.848
    ],
    [
     "in",
-    0.907,
-    0.96
+    0.875,
+    0.928
    ],
    [
     "October,",
-    1.04,
-    2.08
+    1.008,
+    1.968
    ],
    [
     "hundreds",
-    2.133,
-    2.56
+    2.318,
+    2.674
    ],
    [
     "of",
-    2.587,
-    2.64
+    2.727,
+    2.834
    ],
    [
     "supermarkets",
-    2.702,
-    3.44
+    2.889,
+    3.554
    ],
    [
     "across",
-    3.486,
-    3.76
+    3.6,
+    3.874
    ],
    [
     "France",
-    3.829,
-    4.24
+    3.954,
+    4.434
    ],
    [
     "got",
-    4.32,
-    4.56
+    4.574,
+    4.994
    ],
    [
     "a",
-    4.6,
-    4.64
+    5.034,
+    5.074
    ],
    [
     "message.",
-    4.7,
-    5.56
+    5.144,
+    5.714
    ],
    [
     "Not",
-    5.67,
-    6.0
+    6.364,
+    6.484
    ],
    [
     "from",
-    6.032,
-    6.16
+    6.532,
+    6.724
    ],
    [
     "their",
-    6.2,
-    6.4
+    6.751,
+    6.884
    ],
    [
     "managers...",
-    6.453,
-    7.44
+    6.955,
+    8.324
    ],
    [
     "from",
-    7.472,
-    7.6
+    8.974,
+    9.102
    ],
    [
     "a",
-    7.64,
-    7.68
+    9.182,
+    9.262
    ],
    [
     "stranger.",
-    7.742,
-    8.32
+    9.342,
+    10.062
    ],
    [
     "And",
-    8.54,
-    9.2
+    10.872,
+    10.896
    ],
    [
     "it",
-    9.253,
-    9.36
+    10.949,
+    11.056
    ],
    [
     "was",
-    9.4,
-    9.52
+    11.096,
+    11.216
    ],
    [
     "just",
-    9.568,
-    9.76
+    11.312,
+    11.696
    ],
    [
     "one",
-    9.82,
-    10.0
+    11.876,
+    12.416
    ],
    [
     "word.",
-    10.096,
-    10.56
+    12.576,
+    13.296
    ]
+  ],
+  "audio": "b1.wav",
+  "acting": [
+   {
+    "text": "On a Sunday night in October, hundreds of supermarkets across France got a message.",
+    "target_wpm": 165,
+    "measured_wpm": 156,
+    "gap_ms": 0,
+    "revoiced": 1,
+    "rms_db": -20.5,
+    "ok": true,
+    "speed": 0.962
+   },
+   {
+    "text": "Not from their managers... from a stranger.",
+    "target_wpm": 150,
+    "measured_wpm": 136,
+    "gap_ms": 500,
+    "revoiced": 0,
+    "rms_db": -20.4,
+    "ok": true,
+    "speed": 0.765
+   },
+   {
+    "text": "And it was just one word.",
+    "target_wpm": 145,
+    "measured_wpm": 149,
+    "gap_ms": 800,
+    "revoiced": 1,
+    "rms_db": -21.0,
+    "ok": true,
+    "speed": 0.7
+   }
+  ],
+  "pauses": [
+   {
+    "after": "October",
+    "gap_ms": 350,
+    "inserted_ms": 306
+   },
+   {
+    "after": "message",
+    "gap_ms": 650,
+    "inserted_ms": 0
+   },
+   {
+    "after": "managers",
+    "gap_ms": 650,
+    "inserted_ms": 618
+   }
   ]
  },
  "b2": {
-  "dur": 8.07,
+  "dur": 8.836,
   "words": [
    [
     "Defrost.",
-    0.26,
-    1.48
+    0.03,
+    0.852
    ],
    [
     "The",
-    2.3,
-    2.32
+    2.382,
+    2.397
    ],
    [
     "fridges",
-    2.373,
-    2.72
+    2.45,
+    2.877
    ],
    [
     "did",
-    2.76,
-    2.88
+    2.917,
+    3.037
    ],
    [
     "exactly",
-    2.95,
-    3.44
+    3.107,
+    3.597
    ],
    [
     "what",
-    3.472,
-    3.6
+    3.613,
+    3.677
    ],
    [
     "they",
-    3.616,
-    3.68
+    3.709,
+    3.837
    ],
    [
     "were",
-    3.712,
-    3.84
+    3.869,
+    3.997
    ],
    [
     "told...",
-    3.92,
-    4.72
+    4.077,
+    5.037
    ],
    [
     "and",
-    4.76,
-    4.88
+    5.637,
+    5.697
    ],
    [
     "they",
-    4.912,
-    5.04
+    5.729,
+    5.857
    ],
    [
     "kept",
-    5.072,
-    5.2
+    5.964,
+    6.337
    ],
    [
     "doing",
-    5.253,
-    5.52
+    6.444,
+    6.737
    ],
    [
     "it.",
-    5.573,
-    5.76
+    6.79,
+    7.057
    ],
    [
     "All",
-    5.94,
-    6.48
+    7.687,
+    7.767
    ],
    [
     "night.",
-    6.56,
-    7.92
+    7.887,
+    8.567
    ]
+  ],
+  "audio": "b2.wav",
+  "acting": [
+   {
+    "text": "Defrost.",
+    "target_wpm": 140,
+    "measured_wpm": 0,
+    "gap_ms": 0,
+    "revoiced": 0,
+    "rms_db": -21.1,
+    "ok": true,
+    "speed": 0.81
+   },
+   {
+    "text": "The fridges did exactly what they were told... and they kept doing it.",
+    "target_wpm": 170,
+    "measured_wpm": 190,
+    "gap_ms": 1500,
+    "revoiced": 0,
+    "rms_db": -21.1,
+    "ok": true,
+    "speed": 0.9
+   },
+   {
+    "text": "All night.",
+    "target_wpm": 145,
+    "measured_wpm": 136,
+    "gap_ms": 600,
+    "revoiced": 2,
+    "rms_db": -26.5,
+    "ok": true,
+    "speed": 1.2
+   }
+  ],
+  "pauses": [
+   {
+    "after": "Defrost",
+    "gap_ms": 1530,
+    "inserted_ms": 0
+   },
+   {
+    "after": "told",
+    "gap_ms": 600,
+    "inserted_ms": 580
+   }
   ]
  },
  "b3": {
-  "dur": 10.876,
+  "dur": 10.971,
   "words": [
    [
     "By",
-    0.0,
-    0.16
+    0.03,
+    0.038
    ],
    [
     "Monday",
-    0.206,
-    0.48
+    0.084,
+    0.358
    ],
    [
     "morning,",
-    0.54,
-    1.2
+    0.408,
+    0.998
    ],
    [
     "some",
-    1.248,
-    1.44
+    1.298,
+    1.49
    ],
    [
     "cases",
-    1.507,
-    1.84
+    1.57,
+    1.97
    ],
    [
     "had",
-    1.88,
-    2.0
+    2.01,
+    2.13
    ],
    [
     "hit",
-    2.06,
-    2.24
+    2.17,
+    2.29
    ],
    [
     "fifty",
-    2.307,
-    2.64
+    2.37,
+    2.77
    ],
    [
     "degrees",
-    2.7,
-    3.12
+    2.797,
+    3.09
    ],
    [
     "Celsius.",
-    3.19,
-    3.76
+    3.17,
+    3.81
    ],
    [
     "That's",
-    4.997,
-    5.12
+    4.24,
+    4.257
    ],
    [
     "not",
-    5.16,
-    5.28
+    4.296,
+    4.416
    ],
    [
     "a",
-    5.32,
-    5.36
+    4.456,
+    4.496
    ],
    [
     "fridge",
-    5.406,
-    5.68
+    4.542,
+    4.816
    ],
    [
     "anymore...",
-    5.74,
-    6.64
+    4.876,
+    5.856
    ],
    [
     "that's",
-    6.656,
-    6.88
+    6.356,
+    6.628
    ],
    [
     "an",
-    6.933,
-    7.04
+    6.735,
+    6.948
    ],
    [
     "oven.",
-    7.12,
-    8.0
+    7.108,
+    7.668
    ],
    [
     "And",
-    8.586,
-    8.646
+    8.498,
+    8.503
    ],
    [
     "in",
-    8.699,
-    8.806
+    8.556,
+    8.663
    ],
    [
     "a",
-    8.846,
-    8.886
+    8.703,
+    8.743
    ],
    [
     "few",
-    8.946,
-    9.126
+    8.803,
+    8.983
    ],
    [
     "stores,",
-    9.195,
-    9.686
+    9.063,
+    9.743
    ],
    [
     "there",
-    9.739,
-    10.006
+    9.776,
+    9.943
    ],
    [
     "were",
-    10.022,
-    10.086
+    9.991,
+    10.183
    ],
    [
     "fires.",
-    10.179,
-    10.726
+    10.263,
+    10.823
    ]
+  ],
+  "audio": "b3.wav",
+  "acting": [
+   {
+    "text": "By Monday morning, some cases had hit fifty degrees Celsius.",
+    "target_wpm": 190,
+    "measured_wpm": 170,
+    "gap_ms": 0,
+    "revoiced": 1,
+    "rms_db": -17.0,
+    "ok": true,
+    "speed": 1.2
+   },
+   {
+    "text": "That's not a fridge anymore... that's an oven.",
+    "target_wpm": 175,
+    "measured_wpm": 161,
+    "gap_ms": 400,
+    "revoiced": 0,
+    "rms_db": -18.1,
+    "ok": true,
+    "speed": 1.1
+   },
+   {
+    "text": "And in a few stores, there were fires.",
+    "target_wpm": 155,
+    "measured_wpm": 206,
+    "gap_ms": 800,
+    "revoiced": 2,
+    "rms_db": -23.5,
+    "ok": false,
+    "speed": 0.7
+   }
+  ],
+  "pauses": [
+   {
+    "after": "morning",
+    "gap_ms": 300,
+    "inserted_ms": 252
+   },
+   {
+    "after": "anymore",
+    "gap_ms": 500,
+    "inserted_ms": 452
+   }
   ]
  },
  "b4": {
-  "dur": 11.11,
+  "dur": 13.382,
   "words": [
    [
     "When",
-    0.134,
-    0.16
+    0.03,
+    0.046
    ],
    [
     "staff",
-    0.24,
-    0.64
+    0.139,
+    0.606
    ],
    [
     "opened",
-    0.686,
-    0.96
+    0.663,
+    1.006
    ],
    [
     "up",
-    1.013,
-    1.12
+    1.059,
+    1.166
    ],
    [
     "on",
-    1.173,
-    1.28
+    1.219,
+    1.326
    ],
    [
     "Monday,",
-    1.337,
-    2.0
+    1.383,
+    2.206
    ],
    [
     "the",
-    2.02,
-    2.08
+    2.606,
+    2.726
    ],
    [
     "cold",
-    2.144,
-    2.4
+    2.79,
+    3.046
    ],
    [
     "aisles",
-    2.46,
-    2.8
+    3.126,
+    3.606
    ],
    [
     "were",
-    2.848,
-    3.04
+    3.638,
+    3.766
    ],
    [
     "warm.",
-    3.12,
-    3.44
+    3.806,
+    4.326
    ],
    [
     "Around",
-    3.623,
-    4.72
+    4.956,
+    4.995
    ],
    [
     "seven",
-    4.76,
-    4.96
+    5.048,
+    5.315
    ],
    [
     "hundred",
-    5.0,
-    5.28
+    5.395,
+    5.635
    ],
    [
     "supermarkets",
-    5.342,
-    6.08
+    5.697,
+    6.435
    ],
    [
     "had",
-    6.1,
-    6.16
+    6.475,
+    6.595
    ],
    [
     "been",
-    6.192,
-    6.32
+    6.643,
+    6.835
    ],
    [
     "hit.",
-    6.42,
-    6.8
+    6.935,
+    7.475
    ],
    [
     "Fresh",
-    6.947,
-    7.68
+    8.005,
+    8.055
    ],
    [
     "food,",
-    7.776,
-    8.32
+    8.151,
+    9.015
    ],
    [
     "frozen",
-    8.377,
-    8.72
+    9.515,
+    9.926
    ],
    [
     "food...",
-    8.8,
-    9.44
+    10.022,
+    10.966
    ],
    [
     "all",
-    9.48,
-    9.6
+    11.006,
+    11.126
    ],
    [
     "of",
-    9.627,
-    9.68
+    11.153,
+    11.206
    ],
    [
     "it,",
-    9.733,
-    9.92
+    11.259,
+    11.446
    ],
    [
     "thrown",
-    9.989,
-    10.4
+    11.846,
+    12.353
    ],
    [
     "away.",
-    10.496,
-    10.96
+    12.406,
+    13.233
    ]
+  ],
+  "audio": "b4.wav",
+  "acting": [
+   {
+    "text": "When staff opened up on Monday, the cold aisles were warm.",
+    "target_wpm": 160,
+    "measured_wpm": 168,
+    "gap_ms": 0,
+    "revoiced": 0,
+    "rms_db": -18.0,
+    "ok": true,
+    "speed": 0.8
+   },
+   {
+    "text": "Around seven hundred supermarkets had been hit.",
+    "target_wpm": 170,
+    "measured_wpm": 167,
+    "gap_ms": 600,
+    "revoiced": 0,
+    "rms_db": -19.5,
+    "ok": true,
+    "speed": 0.8
+   },
+   {
+    "text": "Fresh food, frozen food... all of it, thrown away.",
+    "target_wpm": 150,
+    "measured_wpm": 119,
+    "gap_ms": 500,
+    "revoiced": 2,
+    "rms_db": -23.2,
+    "ok": false,
+    "speed": 1.2
+   }
+  ],
+  "pauses": [
+   {
+    "after": "Monday",
+    "gap_ms": 400,
+    "inserted_ms": 360
+   },
+   {
+    "after": "food",
+    "gap_ms": 500,
+    "inserted_ms": 431
+   },
+   {
+    "after": "it",
+    "gap_ms": 400,
+    "inserted_ms": 267
+   }
   ]
  },
  "b5": {
-  "dur": 10.87,
+  "dur": 11.925,
   "words": [
    [
     "And",
-    0.068,
-    0.08
+    0.03,
+    0.05
    ],
    [
     "the",
-    0.12,
-    0.24
+    0.09,
+    0.21
    ],
    [
     "way",
-    0.28,
-    0.4
+    0.27,
+    0.45
    ],
    [
     "in?",
-    0.507,
-    1.16
+    0.583,
+    1.01
    ],
    [
     "Old",
-    1.27,
-    1.6
+    1.812,
+    1.857
    ],
    [
     "refrigeration",
-    1.653,
-    2.32
+    1.91,
+    2.657
    ],
    [
     "controllers,",
-    2.373,
-    3.2
+    2.717,
+    3.657
    ],
    [
     "still",
-    3.253,
-    3.52
+    3.704,
+    3.937
    ],
    [
     "connected",
-    3.56,
-    3.92
+    3.985,
+    4.417
    ],
    [
     "to",
-    3.973,
-    4.08
+    4.444,
+    4.497
    ],
    [
     "the",
-    4.1,
-    4.16
+    4.517,
+    4.577
    ],
    [
     "internet...",
-    4.213,
-    5.04
+    4.639,
+    5.697
    ],
    [
     "that",
-    5.072,
-    5.2
+    6.297,
+    6.425
    ],
    [
     "no",
-    5.253,
-    5.36
+    6.478,
+    6.585
    ],
    [
     "longer",
-    5.406,
-    5.68
+    6.642,
+    6.985
    ],
    [
     "get",
-    5.74,
-    5.92
+    7.045,
+    7.225
    ],
    [
     "security",
-    5.973,
-    6.4
+    7.287,
+    7.785
    ],
    [
     "updates.",
-    6.47,
-    7.04
+    7.892,
+    8.505
    ],
    [
     "And",
-    8.145,
-    8.16
+    9.125,
+    9.245
    ],
    [
     "France",
-    8.229,
-    8.64
+    9.314,
+    9.725
    ],
    [
     "isn't",
-    8.7,
-    8.96
+    9.765,
+    9.965
    ],
    [
     "the",
-    8.98,
-    9.04
+    10.005,
+    10.125
    ],
    [
     "only",
-    9.088,
-    9.28
+    10.205,
+    10.525
    ],
    [
     "country",
-    9.34,
-    9.76
+    10.565,
+    10.925
    ],
    [
     "still",
-    9.8,
-    10.0
+    10.978,
+    11.245
    ],
    [
     "running",
-    10.05,
-    10.4
+    11.285,
+    11.565
    ],
    [
     "them.",
-    10.432,
-    10.72
+    11.597,
+    11.805
    ]
+  ],
+  "audio": "b5.wav",
+  "acting": [
+   {
+    "text": "And the way in?",
+    "target_wpm": 165,
+    "measured_wpm": 245,
+    "gap_ms": 0,
+    "revoiced": 2,
+    "rms_db": -18.6,
+    "ok": false,
+    "speed": 0.7
+   },
+   {
+    "text": "Old refrigeration controllers, still connected to the internet... that no longer get security updates.",
+    "target_wpm": 175,
+    "measured_wpm": 137,
+    "gap_ms": 800,
+    "revoiced": 2,
+    "rms_db": -19.5,
+    "ok": false,
+    "speed": 1.193
+   },
+   {
+    "text": "And France isn't the only country still running them.",
+    "target_wpm": 155,
+    "measured_wpm": 201,
+    "gap_ms": 600,
+    "revoiced": 2,
+    "rms_db": -16.8,
+    "ok": false,
+    "speed": 0.7
+   }
+  ],
+  "pauses": [
+   {
+    "after": "in",
+    "gap_ms": 802,
+    "inserted_ms": 0
+   },
+   {
+    "after": "internet",
+    "gap_ms": 600,
+    "inserted_ms": 568
+   }
   ]
  },
  "_audio": {

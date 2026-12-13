@@ -57,6 +57,16 @@ button:focus-visible,input:focus-visible{outline:3px solid #f2c14e;outline-offse
 .thumb img{width:100%;height:100%;object-fit:cover;display:block}
 #thtext{position:absolute;left:5%;right:5%;top:6%;font:900 9cqw/1 'Archivo Black',sans-serif;color:#fff;text-shadow:.4cqw .4cqw 0 #1d1a17,-.4cqw .4cqw 0 #1d1a17,.4cqw -.4cqw 0 #1d1a17,-.4cqw -.4cqw 0 #1d1a17,0 .9cqw 0 #1d1a17}
 ol{color:var(--ink);margin:0;padding-left:22px}
+.vd{border:2px solid var(--line);border-radius:12px;background:#1b1e26;padding:14px 16px;margin-bottom:14px}
+.vd h3{margin:0 0 6px;font:800 18px/1.3 Archivo,sans-serif}
+.vd dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px;margin:8px 0 10px}
+.vd dt{color:var(--mut)}.vd dd{margin:0}
+.dots i{display:inline-block;width:10px;height:10px;border-radius:50%;background:#3a3f4b;margin-right:3px}.dots i.on{background:var(--acc)}
+.sx{overflow-x:auto}.sx table{border-collapse:collapse;width:100%;font-size:14px;min-width:640px}
+.sx th,.sx td{text-align:left;padding:6px 8px;border-top:1px solid var(--line);vertical-align:top}
+.sx th{color:var(--mut);font-weight:600}
+.ebar{display:inline-block;height:8px;border-radius:4px;background:var(--acc);vertical-align:middle}
+.bad{color:#ff8a7a}.okc{color:var(--tl)}
 .card{display:flex;flex-direction:column;justify-content:flex-start;border:2px solid var(--line);border-radius:12px;background:#1b1e26;overflow:hidden;cursor:pointer;text-align:left;color:var(--ink);font:inherit;padding:0}
 .card.on{border-color:var(--acc)}
 .card .th{width:100%;aspect-ratio:16/9;background:#efe6d2 center/cover no-repeat;display:flex;align-items:flex-end;padding:8px}
@@ -88,6 +98,11 @@ code{background:#232733;padding:1px 6px;border-radius:4px;color:var(--ink)}
 <label><input type="checkbox" id="fx" checked> Sound effects</label>
 <label><input type="checkbox" id="cc" checked> Captions</label>
 </div>
+</div></div>
+<div class="band" style="padding-top:0" id="actwrap" hidden><div class="wrap">
+<h2>Voice-acting direction</h2>
+<p style="margin-bottom:14px">How every section is performed: the beat direction sets the overall delivery and its pauses; each sentence then gets its own emotion, energy and pace. "Measured" is what the voice actually did.</p>
+<div id="acting"></div>
 </div></div>
 <div class="band" style="padding-top:0" id="thumbwrap" hidden><div class="wrap">
 <h2>Thumbnail and title options</h2>
@@ -164,10 +179,30 @@ $('cos').insertAdjacentHTML('beforeend',SH.map((s,i)=>s.callouts.map((c,k)=>`<di
 SH.forEach((s,i)=>s.callouts.forEach((c,k)=>{$(`co${i}_${k}`).textContent=c.text;c.t=wordAt(s,c.at)}));
 $('board').innerHTML=SH.map((s,i)=>{const f=(man[(s.cuts||[s])[0].id]||{}).img;return `<button class="card" data-i="${i}"><div class="th" ${f?`style="background-image:url('assets/${esc(f)}')"`:''}><span>${fmt(s.start)} · ${esc(s.chapter||s.shot)}</span></div><div class="t"><q></q><small></small></div></button>`}).join('');
 [...$('board').children].forEach((b,i)=>{const s=SH[i];b.querySelector('q').textContent=s.narration;b.querySelector('small').textContent=s.cuts?'Shots: '+s.cuts.map(c=>c.shot).join(' → '):'Gag: '+s.image});
+// voice-acting sheet (episodes made with voice_acting)
+{const em=await getJSON('emotion_map.json');if(em&&sb.voice_acting){$('actwrap').hidden=false;const root=$('acting');
+  const el=(t,txt,cls)=>{const e=document.createElement(t);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
+  SH.forEach(s=>{const vd=s.voice_direction||(em.beats||{})[s.id];const box=el('div',null,'vd');root.append(box);
+    box.append(el('h3',`${s.chapter||s.id} · ${fmt(s.start)}`));
+    if(vd){const dl=el('dl');const row=(k,v)=>{dl.append(el('dt',k));const d=el('dd');typeof v==='string'?d.textContent=v:d.append(v);dl.append(d)};
+      row('Emotion',vd.emotion);const dots=el('span',null,'dots');for(let k=1;k<=5;k++)dots.append(el('i',null,k<=vd.intensity?'on':''));row('Intensity',dots);
+      row('Speed',`${vd.speed}× of natural`);row('Pitch',`${(vd.pitch?.level||'neutral').replace('_',' ')}, ${vd.pitch?.variation||'subtle'} variation`);
+      row('Delivery',vd.delivery);
+      const ap=(man[s.id]||{}).pauses||[];row('Pauses',(vd.pauses||[]).map((p,k)=>`after “${p.after}” ${p.duration_ms} ms`+(ap[k]?.gap_ms!=null?` (achieved ${ap[k].gap_ms} ms)`:'')).join(' · ')||'none inside the section');
+      if(vd.performance_notes)row('Notes',vd.performance_notes);box.append(dl)}
+    const rep=(man[s.id]||{}).acting||[],rows=(em.sentences||[]).filter(x=>x.beat===s.id);
+    if(rows.length){const wrap=el('div',null,'sx'),tb=el('table');wrap.append(tb);box.append(wrap);
+      const h=el('tr');['Sentence','Emotion','Energy','Pace target → measured','Pauses','Emphasis','Tags','Why'].forEach(x=>h.append(el('th',x)));tb.append(h);
+      rows.forEach((x,k)=>{const r=rep[k]||{},tr=el('tr');tb.append(tr);
+        tr.append(el('td',x.text),el('td',x.emotion));
+        const e=el('td');const b=el('span',null,'ebar');b.style.width=Math.round(x.energy*60)+'px';e.append(b,el('span',' '+x.energy));tr.append(e);
+        tr.append(el('td',`${x.pace}, ${x.wpm} → ${r.measured_wpm||'–'} wpm${r.revoiced?` (re-voiced ${r.revoiced}×)`:''}`,r.ok===false?'bad':'okc'));
+        tr.append(el('td',`${x.pause_before_ms} ms before · ${x.pause_after_ms} ms after${x.breath?' · breath':''}`));
+        tr.append(el('td',(x.emphasis||[]).join(', ')||'–'),el('td',(x.tags||[]).join(', ')||'–'),el('td',x.note||''))})}})}}
 // thumbnail and title (when the episode defines one)
 if(sb.thumbnail&&(man.thumb||{}).img){$('thumbwrap').hidden=false;$('thimg').src='assets/'+man.thumb.img;$('thtext').textContent=sb.thumbnail.text||'';$('titles').innerHTML=(sb.thumbnail.titles||[]).map(()=>'<li></li>').join('');[...$('titles').children].forEach((li,k)=>li.textContent=sb.thumbnail.titles[k])}
 // audio: one narration clip per beat, a ducked music bed, recorded sound effects
-const AU=SH.map(s=>{if(!man[s.id]?.words)return null;const a=new Audio(`assets/${s.id}.mp3`);a.preload='auto';return a});
+const AU=SH.map(s=>{if(!man[s.id]?.words)return null;const a=new Audio(`assets/${man[s.id].audio||s.id+'.mp3'}`);a.preload='auto';return a});
 const MU=AUD.music?Object.assign(new Audio('assets/'+AUD.music),{preload:'auto',volume:0,loop:!!AUD.music_loop}):null;
 const SFXF=Object.fromEntries(Object.entries(AUD.sfx||{}).map(([k,f])=>[k,'assets/'+f]));
 function playSfx(name,vol){if(SFXF[name]){const a=new Audio(SFXF[name]);a.volume=cl(vol??.6);a.play().catch(()=>{})}else if(SFX[name])SFX[name]()}

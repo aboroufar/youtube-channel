@@ -139,7 +139,32 @@
           ]
         }
       ],
-      "narration": "On a Sunday night in October, hundreds of supermarkets across France got a message. Not from their managers... from a stranger. And it was just one word."
+      "narration": "On a Sunday night in October, hundreds of supermarkets across France got a message. Not from their managers... from a stranger. And it was just one word.",
+      "voice_direction": {
+        "emotion": "Mysterious curiosity",
+        "intensity": 3,
+        "speed": 0.85,
+        "pitch": {
+          "level": "slightly_low",
+          "variation": "subtle"
+        },
+        "delivery": "Restrained investigative documentary narration",
+        "pauses": [
+          {
+            "after": "October",
+            "duration_ms": 350
+          },
+          {
+            "after": "message",
+            "duration_ms": 500
+          },
+          {
+            "after": "managers",
+            "duration_ms": 650
+          }
+        ],
+        "performance_notes": "Build suspense gradually. Lower the pitch slightly before the final reveal."
+      }
     },
     {
       "id": "b2",
@@ -279,7 +304,28 @@
           ]
         }
       ],
-      "narration": "Defrost. The fridges did exactly what they were told... and they kept doing it. All night."
+      "narration": "Defrost. The fridges did exactly what they were told... and they kept doing it. All night.",
+      "voice_direction": {
+        "emotion": "Tense revelation",
+        "intensity": 4,
+        "speed": 0.9,
+        "pitch": {
+          "level": "neutral",
+          "variation": "expressive"
+        },
+        "delivery": "Sharp, dramatic realization",
+        "pauses": [
+          {
+            "after": "Defrost",
+            "duration_ms": 1200
+          },
+          {
+            "after": "told",
+            "duration_ms": 600
+          }
+        ],
+        "performance_notes": "Deliver the single word 'Defrost' with chilling finality. Let the implication hang in the air."
+      }
     },
     {
       "id": "b3",
@@ -377,7 +423,28 @@
           ]
         }
       ],
-      "narration": "By Monday morning, some cases had hit fifty degrees Celsius. That's not a fridge anymore... that's an oven. And in a few stores, there were fires."
+      "narration": "By Monday morning, some cases had hit fifty degrees Celsius. That's not a fridge anymore... that's an oven. And in a few stores, there were fires.",
+      "voice_direction": {
+        "emotion": "Urgent escalation",
+        "intensity": 4,
+        "speed": 1.1,
+        "pitch": {
+          "level": "slightly_high",
+          "variation": "expressive"
+        },
+        "delivery": "Fast-paced, alarming documentary style",
+        "pauses": [
+          {
+            "after": "morning",
+            "duration_ms": 300
+          },
+          {
+            "after": "anymore",
+            "duration_ms": 500
+          }
+        ],
+        "performance_notes": "Increase the pace to reflect the rising temperature and danger. Hit the word 'oven' hard."
+      }
     },
     {
       "id": "b4",
@@ -460,7 +527,32 @@
           "fx": []
         }
       ],
-      "narration": "When staff opened up on Monday, the cold aisles were warm. Around seven hundred supermarkets had been hit. Fresh food, frozen food... all of it, thrown away."
+      "narration": "When staff opened up on Monday, the cold aisles were warm. Around seven hundred supermarkets had been hit. Fresh food, frozen food... all of it, thrown away.",
+      "voice_direction": {
+        "emotion": "Somber aftermath",
+        "intensity": 2,
+        "speed": 0.8,
+        "pitch": {
+          "level": "slightly_low",
+          "variation": "flat"
+        },
+        "delivery": "Quiet, reflective devastation",
+        "pauses": [
+          {
+            "after": "Monday",
+            "duration_ms": 400
+          },
+          {
+            "after": "food",
+            "duration_ms": 500
+          },
+          {
+            "after": "it",
+            "duration_ms": 400
+          }
+        ],
+        "performance_notes": "Drop the energy. Sound slightly hollow and regretful about the sheer scale of the waste."
+      }
     },
     {
       "id": "b5",
@@ -547,7 +639,29 @@
           ]
         }
       ],
-      "narration": "And the way in? Old refrigeration controllers, still connected to the internet... that no longer get security updates. And France isn't the only country still running them."
+      "narration": "And the way in? Old refrigeration controllers, still connected to the internet... that no longer get security updates. And France isn't the only country still running them.",
+      "voice_direction": {
+        "emotion": "Ominous warning",
+        "intensity": 3,
+        "speed": 0.9,
+        "pitch": {
+          "level": "low",
+          "variation": "subtle"
+        },
+        "delivery": "Chilling, direct-to-viewer warning",
+        "pauses": [
+          {
+            "after": "in",
+            "duration_ms": 800
+          },
+          {
+            "after": "internet",
+            "duration_ms": 600
+          }
+        ],
+        "performance_notes": "Shift from storytelling to a direct, unsettling warning. End on a lingering, unresolved note."
+      }
     }
-  ]
+  ],
+  "voice_acting": true
 }
