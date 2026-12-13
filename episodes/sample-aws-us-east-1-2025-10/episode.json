@@ -1,0 +1,20 @@
+{
+  "slug": "sample-aws-us-east-1-2025-10",
+  "topic": "AWS us-east-1 outage, 20 October 2025 (DynamoDB DNS)",
+  "format": "deep_dive",
+  "state": "proposed",
+  "created": "2026-12-12T23:51:59+00:00",
+  "done": {},
+  "notes": {},
+  "revisions": {},
+  "ready": null,
+  "qa_findings": [],
+  "history": [
+    {
+      "at": "2026-12-12T23:51:59+00:00",
+      "kind": "created",
+      "stage": null,
+      "text": "AWS us-east-1 outage, 20 October 2025 (DynamoDB DNS)"
+    }
+  ]
+}

@@ -10,3 +10,4 @@ episodes/*/audio/
 episodes/*/render/
 episodes/*/package/*.png
 episodes/*/.lock
+episodes/ytp.log
